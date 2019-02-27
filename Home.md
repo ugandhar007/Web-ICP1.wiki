@@ -1,10 +1,8 @@
 # Find restaurant && translate text using angular
-# Name: 
+# Name: Ugandhar Reddy
 
-Student No: 24
+Student ID: 24
 
-YouTube link
-***
 
 
 
